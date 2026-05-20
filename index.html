@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luna Khoirunnisa — Portofolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">LK.</div>
+  <div class="hamburger" onclick="document.querySelector('ul').classList.toggle('open')"><i class="fas fa-bars"></i></div>
+  <ul>
+    <li><a href="#hero" onclick="this.parentElement.classList.remove('open')">Home</a></li>
+    <li><a href="#dashboard" onclick="this.parentElement.classList.remove('open')">Dashboard</a></li>
+    <li><a href="#about" onclick="this.parentElement.classList.remove('open')">About</a></li>
+    <li><a href="#contact" onclick="this.parentElement.classList.remove('open')">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-text" data-aos="fade-right">
+    <h1>Hai everyone, <span>I'm Luna</span></h1>
+    <p><span id="typed"></span></p>
+    <p>Mahasiswi semester 2 Teknik Informatika yang antusias membangun antarmuka web yang indah dan fungsional serta terus belajar menciptakan pengalaman digital yang nyaman bagi penggunanya.</p>
+    <a href="#dashboard" class="btn btn-primary">Tap Luna's Heart</a>
+  </div>
+  <div class="hero-img" data-aos="fade-left" data-aos-delay="200">
+    <img src="WhatsApp Image 2026-05-06 at 22.02.35.jpeg" alt="Foto Luna">
+  </div>
+</section>
+
+<!-- DASHBOARD-->
+<section class="dashboard" id="dashboard">
+  <h2 class="section-title" data-aos="fade-up">Dashboard <span>Luna</span></h2>
+  <div class="Habit-grid">
+    <div class="card" data-aos="fade-up" data-aos-delay="0">
+      <img src="WhatsApp Image 2026-05-06 at 22.08.28.jpeg">
+      <div class="card-body">
+        <h3>Mendengarkan Musik</h3>
+        <p>Hari-hari dimulai dengan dan diakhiri dengan musik.</p>
+        <div class="tags"><span>Spotify</span><span>Youtube</span><span>Music</span></div>
+      </div>
+    </div>
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
+      <img src="WhatsApp Image 2026-05-06 at 22.25.01.jpeg">
+      <div class="card-body">
+        <h3>Journaling </h3>
+        <p>Menuangkan pikiran dan mengurangi stres melalui tulisan sebagai bahan refleksi diri.</p>
+        <div class="tags"><span>Keep Notes</span><span>Story Journal</span></div>
+      </div>
+    </div>
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <img src="WhatsApp Image 2026-05-06 at 22.28.37.jpeg">
+      <div class="card-body">
+        <h3>Membuat Todo List</h3>
+        <p>Bikin todo list menjadi cara biar semua rencana ga berantakan.</p>
+        <div class="tags"><span>Keep Notes</span><span>Quick Notes</span></div>
+      </div>
+    </div>
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <img src="WhatsApp Image 2026-05-06 at 22.32.14.jpeg">
+      <div class="card-body">
+        <h3>Menonton(Film, Series, Edukasi)</h3>
+        <p>Merehatkan pikiran sejenak biar otak ga burnout .</p>
+        <div class="tags"><span>LOKTV</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT & CONTACT -->
+<section class="about-contact" id="about">
+  <div class="about-card" data-aos="fade-right">
+    <h2 class="section-title" style="text-align:left;font-size:1.4rem">Tentang <span>Luna</span></h2>
+    <p>Saya Luna Khoirunnisa, mahasiswi Teknik Informatika semester 2 yang tertarik di dunia web development. Buat saya, desain yang bagus itu bukan cuma enak dilihat, tapi juga enak dipakai. Saya terus belajar dan bereksperimen dengan teknologi yang up to date untuk menghasilkan karya yang lebih baik di keesokan harinya. 
+    <p>Di luar itu, saya suka mendengarkan musik, journaling, bikin to-do list, dan nonton film. Dari kebiasaan tersebut, saya jadi terbiasa menuangkan ide, lebih rapi dalam berpikir, serta lebih peka terhadap pengalaman pengguna saat membuat sebuah website.</p>
+  </div>
+  <div class="contact-card" id="contact" data-aos="fade-left">
+    <h3>Hubungi Luna</h3>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Terkirim! ✓'">
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Pesan Anda..." required></textarea>
+      <button type="submit" class="btn btn-primary" style="border:none;cursor:pointer;width:100%">Kirim Pesan</button>
+    </form>
+    <div class="socials">
+        <a href="https://github.com/avengedsevenfold8978-ux"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/628813757082" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://instagram.com/l.unnaa__" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@l.unnaa_" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://www.linkedin.com/in/luna-khoirunnisa-7468a1372?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Luna Khoirunnisa. All rights reserved.</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
